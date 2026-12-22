@@ -60,6 +60,6 @@ District shares of households with `hh_inc_remit_for > 0`, computed as a simple 
 * Districts per class: unweighted 76, 23, 17, 7, 3; weighted 71, 28, 16, 6, 5
 * Districts that change class: 12. Correlation between weighted and unweighted shares: 0.994
 
-### Result compared with my prediction (max 100 words)
+### Result compared with my prediction
 
 Right. Tharparkar's unweighted share is 0.0%, the same as its weighted share, and its class stays 1. Weights are positive, so a weighted share of zero means every sampled household reports nothing, and the unweighted share must be zero too. Elsewhere weights matter little: 12 districts change class and the top break moves from 37.7 to 42.5. Chapter 7 idea: weights and sample size move estimates and class breaks, but cannot turn a zero into a positive share.
