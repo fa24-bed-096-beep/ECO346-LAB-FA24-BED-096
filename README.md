@@ -38,7 +38,7 @@ Equal Earth is EPSG:8857, Robinson is ESRI:54030. Both maps use the same palette
 * **Ratio of Robinson area to Equal Earth area: 1.00**
 * (For reference, Pakistan's ratio would be 0.91.)
 
-### Result compared with my prediction (max 100 words)
+### Result compared with my prediction 
 
 Half right. Africa's share fell from 22.2% to 19.2% in Robinson, as predicted, and Europe rose from 17.1% to 20.7%. I was wrong about Italy: its Robinson/Equal Earth area ratio is 1.00, not larger. I missed that Robinson's area distortion is close to zero near 40-45 degrees north and grows towards the poles, while the tropics are squeezed. Chapter 7 idea: no flat map preserves everything, so compromise projections trade distortions, and the size of the area distortion depends on latitude.
 
